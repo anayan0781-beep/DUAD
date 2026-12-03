@@ -2,21 +2,30 @@ import json
 from pathlib import Path
 
 
-def show_pokemon_by_type(json_path, requested_type):
+def load_pokemon(json_path):
     with json_path.open("r", encoding="utf-8") as json_file:
-        pokemon_list = json.load(json_file)
+        return json.load(json_file)
 
-    found_match = False
+
+def filter_pokemon_by_type(pokemon_list, requested_type):
+    matching_pokemon = []
+    type_to_find = requested_type.casefold()
 
     for pokemon in pokemon_list:
         pokemon_type = pokemon["type"].strip().casefold()
+        if pokemon_type == type_to_find:
+            matching_pokemon.append(pokemon)
 
-        if pokemon_type == requested_type.casefold():
-            print(pokemon["name"])
-            found_match = True
+    return matching_pokemon
 
-    if not found_match:
+
+def show_pokemon_by_type(matching_pokemon, requested_type):
+    if not matching_pokemon:
         print(f"No se encontraron Pokémon de tipo {requested_type}.")
+        return
+
+    for pokemon in matching_pokemon:
+        print(pokemon["name"])
 
 
 def main():
@@ -24,9 +33,10 @@ def main():
     json_path = python_basics / "JSON_Handling" / "pokemon.json"
 
     requested_type = input("Ingresá el tipo de Pokémon que querés buscar: ").strip()
-    show_pokemon_by_type(json_path, requested_type)
+    pokemon_list = load_pokemon(json_path)
+    matching_pokemon = filter_pokemon_by_type(pokemon_list, requested_type)
+    show_pokemon_by_type(matching_pokemon, requested_type)
 
 
 if __name__ == "__main__":
     main()
-    
