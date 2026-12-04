@@ -1,0 +1,4 @@
+cd ..\Proyectos
+New-Item -ItemType File -Name ideas.txt
+Set-Content -Path .\ideas.txt -Value "Este es mi primer archivo."
+cat .\ideas.txt
