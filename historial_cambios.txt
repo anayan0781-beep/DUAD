@@ -1,0 +1,22 @@
+﻿Historial de cambios del repositorio DUAD
+Rama revisada: past-exercises
+
+d0a3254 - Refactor JSON extra exercises
+Qué cambió: Se reorganizó el código de los cuatro ejercicios extra de manejo de JSON.
+Por qué: Para que el código de los ejercicios fuera más fácil de leer y mantener.
+
+3b5a846 - Refactor CSV extra exercises
+Qué cambió: Se reorganizó el código de los ejercicios extra 1, 2 y 4 de manejo de CSV.
+Por qué: Para que el código de esos ejercicios fuera más fácil de revisar y mantener.
+
+d371e25 - Agregar proyecto y ejercicios extra de manejo de JSON
+Qué cambió: Se agregaron pokemon.json, pokemon_manager.py y cuatro ejercicios extra de JSON.
+Por qué: Para entregar el proyecto de Pokémon y practicar la lectura y escritura de datos JSON en Python.
+
+3e5c5c7 - Agregar ejercicios extra de manejo de CSV
+Qué cambió: Se agregaron cuatro ejercicios extra de manejo de CSV.
+Por qué: Para completar la práctica de CSV del módulo, con ejercicios como leer registros, filtrarlos y contar categorías.
+
+78d0f5e - Agregar ejercicios de Funciones Extra
+Qué cambió: Se agregaron tres ejercicios extra de funciones para contar un carácter, filtrar palabras por longitud y contar vocales.
+Por qué: Para practicar cómo recibir datos con parámetros y devolver resultados con return.
